@@ -36,8 +36,3 @@ I build fast, accessible interfaces for web and mobile. For 5+ years I've worked
 - 🤝 Open to **remote frontend roles** and **freelance projects**. Let's talk!
 
 ---
-
-## 📊 GitHub stats
-
-![Martin's GitHub stats](https://github-readme-stats.vercel.app/api?username=martinmilani&show_icons=true&hide_border=true&theme=transparent)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=martinmilani&layout=compact&hide_border=true&theme=transparent)
